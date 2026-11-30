@@ -1,6 +1,6 @@
 {
     "name": "dn_welcome",
-    "version": "2.3.3-SNAPSHOT",
+    "version": "2.3.3",
     "title": "${bundleName}",
     "description": "${bundleDescription}",
     "i18n": ["bundle"],
