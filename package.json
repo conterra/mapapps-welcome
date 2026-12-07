@@ -1,6 +1,6 @@
 {
     "name": "mapapps-welcome",
-    "version": "2.3.4-SNAPSHOT",
+    "version": "2.3.4",
     "private": true,
     "license": "Apache-2.0",
     "scripts": {
